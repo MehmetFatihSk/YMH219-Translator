@@ -1,0 +1,54 @@
+# Visual Studio ve .NET derleme ciktilari
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+publish/
+artifacts/
+
+# Visual Studio calisma dosyalari
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+
+# Test ve kapsam sonuclari
+TestResults/
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+
+# Isletim sistemi dosyalari
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Gecici dosyalar
+*.tmp
+*.bak
+*.log
+~$*
+
+# Yerel ayar ve API anahtari dosyalari (repoya yuklenmez)
+appsettings.local.json
+*.local.json
+settings.local.json
